@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Vaagdevi College of Engineering</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="auth-page">
+    <div class="auth-container">
+        <img src="vaagdevi_college_of_engineering_cover.jpg" alt="Vaagdevi College" class="auth-cover-img">
+        <div class="auth-header">
+            <h1>Create Account</h1>
+            <p>Join the Vaagdevi Community</p>
+        </div>
+        <form action="/register" method="POST">
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="student@vaagdevi.edu.in" required>
+            </div>
+            <div class="form-group">
+                <label for="department">Department</label>
+                <select id="department" name="department" required>
+                    <option value="" disabled selected>Select your department</option>
+                    <option value="cse">Computer Science (CSE)</option>
+                    <option value="ece">Electronics (ECE)</option>
+                    <option value="civil">Civil Engineering</option>
+                    <option value="mech">Mechanical</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <div class="form-group">
+                <label for="confirm_password">Confirm Password</label>
+                <input type="password" id="confirm_password" name="confirm_password" required>
+            </div>
+            <button type="submit" class="btn-primary">Register</button>
+        </form>
+        <p class="auth-footer">Already have an account? <a href="login.html">Login here</a></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
